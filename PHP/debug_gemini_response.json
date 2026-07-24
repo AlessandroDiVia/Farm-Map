@@ -1,0 +1,35 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "```sql\nSELECT f.nome\nFROM farmacie f\nJOIN disponibilita_farmaci df ON f.id = df.farmacia_id\nJOIN farmaci fa ON df.farmaco_id = fa.id\nWHERE fa.nome = 'Tachipirina';\n```"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "avgLogprobs": -0.0055233997399689724
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 256,
+    "candidatesTokenCount": 61,
+    "totalTokenCount": 317,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 256
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 61
+      }
+    ]
+  },
+  "modelVersion": "gemini-2.0-flash",
+  "responseId": "ElpaaKvMHPDZx_APsLvzqAM"
+}
